@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Table.html</title>
+
+    <style>
+
+        body {
+            font-family: Arial,sans-serif;
+            text-align: center;
+            margin: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 12px;
+            height: 65px;
+            box-sizing: border-box;
+        }
+
+        /* Table Header */
+        th {
+            background-color: #34495e;
+            color: white;
+        }
+
+        /* Student Details */
+        .details {
+            text-align: left;
+            margin: 10px;
+            font-weight: bold;
+        }
+
+        /* Odd Days */
+        .odd {
+            background-color: #eaf3f8;
+        }
+
+        /* Even Days */
+        .even {
+            background-color: #edf6ed;
+        }
+
+        /* Lab */
+        .lab {
+            background-color: #eee8f7;
+            font-weight: bold;
+        }
+
+        /* EVS */
+        .evs {
+            background-color: #fff8dc;
+            font-weight: bold;
+        }
+
+        /* Mini Project */
+        .project {
+            background-color: #fcebdc;
+            font-weight: bold;
+        }
+
+        /* Tea Break */
+        .break {
+            background-color: #e6e6e6;
+            font-weight: bold;
+            color:red;
+        }
+
+        /* Footer */
+        .footer {
+            font-weight: bold;
+            font-size: 18px;
+            background-color: #34495e;
+            color: white;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<!-- NAME AND USN -->
+
+<div class="details">
+    Name: N Brunda<br>
+    USN: 1BI24CS133
+</div>
+
+
+<!-- HEADER -->
+
+<h1>TIME TABLE</h1>
+
+<h2>5th Sem, B Section</h2>
+
+
+<table>
+
+<!-- TABLE HEADER -->
+
+<tr>
+
+    <th>TIME<br>DAYS</th>
+
+    <th>8:00-9:00</th>
+    <th>9:00-10:00</th>
+    <th>10:00-10:30</th>
+    <th>10:30-11:30</th>
+    <th>11:30-12:30</th>
+    <th>12:30-1:30</th>
+    <th>1:30-2:30</th>
+    <th>2:30-3:30</th>
+    <th>3:30-4:30</th>
+    <th>4:30-5:30</th>
+
+</tr>
+
+
+<!-- MONDAY -->
+
+<tr class="odd">
+
+    <th>MON</th>
+
+    <td>CNS<hr>KNP<hr>523</td>
+
+    <td>TOC<hr>SHG<hr>523</td>
+
+    <td rowspan="6" class="break">
+        TEA<br>BREAK
+    </td>
+
+    <td>AI<hr>MJ<hr>523</td>
+
+    <td>SE<hr>MH<hr>523</td>
+
+    <td>RM<hr>523</td>
+
+    <td></td>
+
+    <td colspan="2" class="project">
+        MINI PROJECT
+    </td>
+
+    <td></td>
+
+</tr>
+
+
+<!-- TUESDAY -->
+
+<tr class="even">
+
+    <th>TUE</th>
+
+    <td></td>
+    <td></td>
+
+    <td></td>
+    <td></td>
+
+    <td>AI<hr>MJ<hr>521</td>
+
+    <td>SE<hr>MH<hr>521</td>
+
+    <td>TOC<hr>SHG<hr>521</td>
+
+    <td>CNS<hr>KNP<hr>521</td>
+
+    <td></td>
+
+</tr>
+
+
+<!-- WEDNESDAY -->
+
+<tr class="odd">
+
+    <th>WED</th>
+
+    <td>RM<hr>523</td>
+
+    <td>SE<hr>MH<hr>523</td>
+
+    <td>TOC<hr>SHG<hr>523</td>
+
+    <td>AI<hr>MJ<hr>523</td>
+
+    <td></td>
+
+    <td colspan="2" class="lab">
+        WT LAB / CNS LAB<hr>
+        B1+B2 / B3+B4<hr>
+        503 / 527A
+    </td>
+
+    <td></td>
+
+    <td></td>
+
+</tr>
+
+
+<!-- THURSDAY -->
+
+<tr class="even">
+
+    <th>THU</th>
+
+    <td></td>
+    <td></td>
+
+    <td class="evs">
+        Online<hr>
+        EVS<hr>
+        KRS
+    </td>
+
+    <td></td>
+    <td></td>
+
+    <td colspan="2" class="project">
+        MINI PROJECT
+    </td>
+
+    <td></td>
+    <td></td>
+
+</tr>
+
+
+<!-- FRIDAY -->
+
+<tr class="odd">
+
+    <th>FRI</th>
+
+    <td colspan="2" class="lab">
+        WT LAB / CNS LAB<hr>
+        B3+B4 / B1+B2<hr>
+        503 / 527A
+    </td>
+
+    <td>TOC<hr>SHG<hr>527C</td>
+
+    <td>CNS<hr>KNP<hr>527C</td>
+
+    <td></td>
+
+    <td>RM<hr>527C</td>
+
+    <td>SE<hr>MH<hr>527C</td>
+
+    <td></td>
+    <td></td>
+
+</tr>
+
+
+<!-- SATURDAY -->
+
+<tr class="even">
+
+    <th>SAT</th>
+
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+
+</tr>
+
+
+<!-- TABLE FOOTER -->
+
+<tfoot>
+
+<tr>
+
+    <td colspan="11" class="footer">
+        End Of Time Table
+    </td>
+
+</tr>
+
+</tfoot>
+
+</table>
+
+</body>
+
+</html>
